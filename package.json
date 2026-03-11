@@ -1,0 +1,37 @@
+{
+  "name": "eventloop-test",
+  "description": "A practical guide to understanding Node.js event loop blocking and how to fix it using worker threads.",
+  "scripts": {
+    "test-bad": "autocannon -m POST -H 'Content-Type: application/json' -b '{\"input\": \"a-very-long-password-string-that-needs-to-be-checked-1\"}' -d 10 -c 10 http://localhost:3000/test",
+    "test-good": "autocannon -m POST -H 'Content-Type: application/json' -b '{\"input\": \"a-very-long-password-string-that-needs-to-be-checked-1\"}' -d 10 -c 10 http://localhost:3001/test",
+    "test-load": "node src/load-test.js",
+    "test-examples": "node src/run-examples.js",
+    "start-bad": "node src/server-bad.js",
+    "start-good": "node src/server-good.js"
+  },
+  "keywords": [
+    "node",
+    "eventloop",
+    "blocking",
+    "non-blocking",
+    "worker-threads",
+    "piscina",
+    "autocannon",
+    "benchmark",
+    "performance",
+    "javascript",
+    "nodejs"
+  ],
+  "author": "Sachin K Samad",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "autocannon": "^8.0.0",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jimp": "^1.6.0",
+    "open": "^11.0.0",
+    "piscina": "^5.1.4",
+    "zod": "^4.3.6"
+  }
+}
